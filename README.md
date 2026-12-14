@@ -3,7 +3,7 @@ This Blazor WebAssembly tool generates GUIDs using the .NET GUID API. Check it o
 The published application is hosted with Cloudflare Workers Static Assets. Build it locally with:
 
 ```bash
-npm install --global pnpm@12.21.0
+npm install --global pnpm@12.29.0
 pnpm install --frozen-lockfile
 pnpm run build:cloudflare
 ```
